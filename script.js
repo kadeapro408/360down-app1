@@ -1,4 +1,4 @@
-const API_URL = 'https://360down-apiv11-production-a7e5df1c.up.railway.app/';  
+const API_URL = 'https://360down-apiv11-production-a7e5df1c.up.railway.app';  
 
 // DOM Elements
 const appContainer = document.getElementById('appContainer');
