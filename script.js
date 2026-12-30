@@ -1,4 +1,4 @@
-const API_URL = 'http://127.0.0.1:8000'; 
+const API_URL = 'https://360down-apiv1-production.up.railway.app/'; 
 
 // DOM Elements
 const appContainer = document.getElementById('appContainer');
